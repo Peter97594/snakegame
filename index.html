@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>贪吃蛇</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="title">贪吃蛇</div>
+      <div class="scoreboard">
+        <span>分数：</span><span id="score">0</span>
+      </div>
+      <div class="controls">
+        <button id="btn-start">开始/暂停</button>
+        <button id="btn-restart">重新开始</button>
+      </div>
+    </header>
+    <main class="board">
+      <canvas id="game" width="480" height="480"></canvas>
+    </main>
+    <footer class="hint">
+      <div>方向键或 WASD 控制方向，P 暂停，R 重开</div>
+      <div class="touch">
+        <button data-dir="U">↑</button>
+        <div>
+          <button data-dir="L">←</button>
+          <button data-dir="D">↓</button>
+          <button data-dir="R">→</button>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>

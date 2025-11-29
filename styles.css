@@ -1,0 +1,15 @@
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;display:flex;align-items:center;justify-content:center;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:#0b1020;color:#e6e8ef}
+.app{width:min(92vw,560px)}
+.topbar{display:flex;align-items:center;gap:12px;justify-content:space-between;margin-bottom:12px}
+.title{font-weight:700}
+.scoreboard{font-variant-numeric:tabular-nums}
+.controls button{padding:8px 12px;border-radius:8px;border:1px solid #2a3557;background:#162040;color:#e6e8ef;cursor:pointer}
+.controls button:hover{filter:brightness(1.1)}
+.board{display:grid;place-items:center;border:1px solid #2a3557;border-radius:12px;background:radial-gradient(1200px 600px at 20% 0%,#101735,#0b1020)}
+canvas{max-width:100%;height:auto;image-rendering:pixelated}
+.hint{margin-top:10px;display:grid;gap:8px;place-items:center;font-size:14px;color:#b9bfd3}
+.touch{display:grid;gap:6px}
+.touch button{padding:6px 10px;border-radius:6px;border:1px solid #2a3557;background:#162040;color:#e6e8ef}
